@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Issue Tracker",
+  "description": "A high-fidelity issue tracker featuring an active binary max-heap priority scheduler, a state-machine workflow validator, a four-phase Kanban visualizer, and a full transaction audit ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
